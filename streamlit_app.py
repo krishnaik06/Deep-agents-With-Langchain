@@ -62,8 +62,10 @@ def internet_search(
             topic=topic,
         )
     except Exception as e:
-        st.error(f"Internet search failed: {e}")
-        raise
+        return (
+            f"Internet search failed: {type(e).__name__}. "
+            "Please check your connection and API configuration."
+        )
 
 # ---------------------------------------------------------------------------
 # Structured output schema (notebook 4: structured output with subagents)
