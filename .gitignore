@@ -1,0 +1,55 @@
+# Environment variables and secrets
+.env
+.env.*
+.dotenv
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+
+# Test and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model and data artifacts
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.ckpt
